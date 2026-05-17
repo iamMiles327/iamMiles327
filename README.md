@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm here ☕
 
-<!--
-**iamMiles327/iamMiles327** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **iamMiles327**, a data scientist.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on personal side projects
+- 🎯 Goal: ship something useful every week
+- 📚 Reading the source is the best documentation
+
+## Tech
+
+`gRPC` `PostgreSQL` `JavaScript` `Protobuf` `Laravel` `Rails`
+
+---
+
+_Naps are productive._
